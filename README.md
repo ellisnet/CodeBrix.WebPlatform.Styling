@@ -38,7 +38,7 @@ Every platform package depends on `CodeBrix.WebPlatform.Styling.Tailwind4.Source
 
 ## The source package
 
-`CodeBrix.WebPlatform.Styling.Tailwind4.Sources` carries the source of the programs as zip archives under `sources/<version>/`: Tailwind CSS itself, the Bun runtime the programs are compiled with, and the JavaScriptCore (WebKit) and TinyCC source that the runtime contains. Nothing from it is copied into a build. Its `SOURCES-README.txt` says exactly what each archive holds and how it was made, and its `TailwindSources` class lists the archives and their sha256 hashes.
+`CodeBrix.WebPlatform.Styling.Tailwind4.Sources` carries the source of the programs as zip archives under `sources/v<version>/`: Tailwind CSS itself, the Bun runtime the programs are compiled with, and the JavaScriptCore (WebKit) and TinyCC source that the runtime contains. Nothing from it is copied into a build. Its `SOURCES-README.txt` says exactly what each archive holds and how it was made, and its `TailwindSources` class lists the archives and their sha256 hashes.
 
 ## Sample Code
 
@@ -72,6 +72,9 @@ The NuGet packages include `AGENT-README.txt`, a complete API reference and usag
 
 Additional sample code and usage examples are available in the `CodeBrix.WebPlatform.Styling.Tests` project:
 https://github.com/ellisnet/CodeBrix.WebPlatform.Styling/tree/main/tests/CodeBrix.WebPlatform.Styling.Tests
+
+Blueprints - how-to recipes drawn from the sample applications that use this add-in - live in the CodeBrix.WebPlatform repository; `BLUEPRINTS-Index.md` in this repository points to them:
+https://github.com/ellisnet/CodeBrix.WebPlatform.Styling/blob/main/BLUEPRINTS-Index.md
 
 ## License
 

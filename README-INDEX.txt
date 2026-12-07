@@ -18,6 +18,13 @@ AGENT-README FILES (consumer documentation, one per NuGet package)
       CodeBrix.WebPlatform.Styling.Tailwind4.Sources - the source of those
       programs, which every platform package depends on.
 
+BLUEPRINTS (how-to recipes drawn from the sample applications)
+--------------------------------------------------------------
+  BLUEPRINTS-Index.md
+      A pointer: this repository has no sample application, so the
+      recipes for this add-in are in the CodeBrix.WebPlatform
+      repository's blueprint files, which this file names.
+
 MAINTAINER AND EXTRAS
 ---------------------
   MAINTAINER-README.txt
